@@ -2,7 +2,7 @@ const express = require('express');
 const axios = require('axios');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 8080;
 const API_KEY = 'a2991a89c2369d1c287fde4544398a49'; // Substitua pela sua chave da OpenWeatherMap
 const API_URL = 'https://api.openweathermap.org/data/2.5/weather';
 
